@@ -1,10 +1,10 @@
 {
-  "version": "1.57.3",
-  "fichier": "Gestock-Pro-Setup-1.57.3.exe",
-  "taille": 85401459,
-  "sha256": "39dcc98dea6a387211ae44c5f2ad07c2eec1b62b4bcf801ab6ed62db90b43049",
+  "version": "1.57.4",
+  "fichier": "Gestock-Pro-Setup-1.57.4.exe",
+  "taille": 85419095,
+  "sha256": "f422d1d20c3f455a9fa53da6e1d2bde24cd9cea0b50f8b38a344e1d231ddf32e",
   "date": "2026-11-30",
-  "notes": "Prix en ligne : nouveau design de la page + réglages plus lisibles.",
-  "signature": "BW0xY3xPXpuXGeMY3WB2yp2wLmn12/YDHeUMFLkhuM/Vq11YItl96lOjF+xBGprWkxPsMtkIrarsnWjxV3QbDg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.3.exe"
+  "notes": "Fermeture : bouton Sauvegarde USB lisible, la clé est détectée toute seule.",
+  "signature": "LOnPkOBg529dxsSVWHbR0SAK++WimUot0dReSubb29L2yiBEEeHDrH32qUGCT9s/fX2be5B5NGddAwgMmeVNDA==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.4.exe"
 }
