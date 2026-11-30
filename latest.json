@@ -1,10 +1,10 @@
 {
-  "version": "1.56.7",
-  "fichier": "Gestock-Pro-Setup-1.56.7.exe",
-  "taille": 85318007,
-  "sha256": "2647905d70fc0775edee6e3333dc139326a35b98f332a676164d00c441243ef8",
+  "version": "1.57.0",
+  "fichier": "Gestock-Pro-Setup-1.57.0.exe",
+  "taille": 85350929,
+  "sha256": "5dbb1ab8c5b5611b0595654df73fd3851f4dd4054a6ab7beba9be5e35cd6e022",
   "date": "2026-11-30",
-  "notes": "Miniatures des images dans l'éditeur de l'écran client. Nouvelles clés de signature : installer cette version à la main (USB) une fois.",
-  "signature": "LtJONbiYpcCklpDJEHY9ZgA2aiccAcG3irZ1Ee+YaKIse7+2T1dOYs5mjWrhDPjDhhel8EATrpA7vi/OXALDAg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.56.7.exe"
+  "notes": "Prix en ligne pour les clients : QR à coller, page des prix sur le téléphone du client (Tailscale Funnel).",
+  "signature": "XJjSw1EqPSNxqr/FEr1PnQMoqJCHcmLp694lcXgNu52oigpLZ9hdcb59fLtdp32Z9L/Jid/HJSArOAfWDmFAAQ==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.0.exe"
 }
