@@ -1,10 +1,10 @@
 {
-  "version": "1.57.1",
-  "fichier": "Gestock-Pro-Setup-1.57.1.exe",
-  "taille": 85435450,
-  "sha256": "d851d57bd4fafa460f044b6f2bb47ad60b27aca5f081a9d514c8de927cc8e1d8",
+  "version": "1.57.2",
+  "fichier": "Gestock-Pro-Setup-1.57.2.exe",
+  "taille": 85428712,
+  "sha256": "b6cc1b0228599ae8d843c8a52a5d8e02b0e3e36aeb6da0ea127105e3ab52404a",
   "date": "2026-11-30",
-  "notes": "Prix en ligne pour les clients : QR à coller, page des prix sur le téléphone du client (Tailscale Funnel).",
-  "signature": "05MOwYP5EbTkUs/iMx3wqHIMuL4+xVnWgZ2qS7htpwzlxjLTKkM7OprJzGh7/DkdlGwUtclSvWpEYqbhJRPYAg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.1.exe"
+  "notes": "Page des prix pour les clients : nouveau design.",
+  "signature": "ElIu38DtnyGRHnkrM58KJxvt4Ky+nkJkBtr7A2XwfrtDRVBzmiL6HyU9nKWVu88Vf0tnWWgvKYkAhrHLVFlKBg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.2.exe"
 }
