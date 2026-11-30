@@ -1,10 +1,10 @@
 {
-  "version": "1.57.2",
-  "fichier": "Gestock-Pro-Setup-1.57.2.exe",
-  "taille": 85428712,
-  "sha256": "b6cc1b0228599ae8d843c8a52a5d8e02b0e3e36aeb6da0ea127105e3ab52404a",
+  "version": "1.57.3",
+  "fichier": "Gestock-Pro-Setup-1.57.3.exe",
+  "taille": 85401459,
+  "sha256": "39dcc98dea6a387211ae44c5f2ad07c2eec1b62b4bcf801ab6ed62db90b43049",
   "date": "2026-11-30",
-  "notes": "Page des prix pour les clients : nouveau design.",
-  "signature": "ElIu38DtnyGRHnkrM58KJxvt4Ky+nkJkBtr7A2XwfrtDRVBzmiL6HyU9nKWVu88Vf0tnWWgvKYkAhrHLVFlKBg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.2.exe"
+  "notes": "Prix en ligne : nouveau design de la page + réglages plus lisibles.",
+  "signature": "BW0xY3xPXpuXGeMY3WB2yp2wLmn12/YDHeUMFLkhuM/Vq11YItl96lOjF+xBGprWkxPsMtkIrarsnWjxV3QbDg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.3.exe"
 }
