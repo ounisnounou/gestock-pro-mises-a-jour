@@ -1,10 +1,10 @@
 {
-  "version": "1.56.6",
-  "fichier": "Gestock-Pro-Setup-1.56.6.exe",
-  "taille": 85340239,
-  "sha256": "82676f04a7d8769bc142ce2dffa210345a3e9b9d233cdfd6a771cf5f47b70c92",
-  "date": "2026-11-26",
-  "notes": "Caisse : boutons du pavé plus lisibles (icône à gauche, rien n'est coupé).",
-  "signature": "DVETorI3/Cr0Hj2rS3z1vP0bZncrOu9ms1NUNGw4S4lDgrUAXecNYtZaSxszbfShvouWvW9ypMAEcEHVghQ2Dw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.56.6.exe"
+  "version": "1.56.7",
+  "fichier": "Gestock-Pro-Setup-1.56.7.exe",
+  "taille": 85318007,
+  "sha256": "2647905d70fc0775edee6e3333dc139326a35b98f332a676164d00c441243ef8",
+  "date": "2026-11-30",
+  "notes": "Miniatures des images dans l'éditeur de l'écran client. Nouvelles clés de signature : installer cette version à la main (USB) une fois.",
+  "signature": "LtJONbiYpcCklpDJEHY9ZgA2aiccAcG3irZ1Ee+YaKIse7+2T1dOYs5mjWrhDPjDhhel8EATrpA7vi/OXALDAg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.56.7.exe"
 }
