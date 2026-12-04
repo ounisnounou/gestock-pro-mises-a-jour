@@ -1,10 +1,10 @@
 {
-  "version": "1.57.6",
-  "fichier": "Gestock-Pro-Setup-1.57.6.exe",
-  "taille": 85378807,
-  "sha256": "8d1e3037700efb217a79cba0753cf3038136c295ec5c336d42458910960f041c",
+  "version": "1.57.7",
+  "fichier": "Gestock-Pro-Setup-1.57.7.exe",
+  "taille": 85422640,
+  "sha256": "257d8265b7147c83692cba4c7e66c39c0ddb552807c9bf757c03b6e5ca80b23b",
   "date": "2026-12-04",
-  "notes": "Caisse : Supprimer ligne en rouge, bouton Retour transparent.",
-  "signature": "hXaKlEkTKS33H3wnVl9oX4SCovVG8XGDl8iMbVeqQkOrJRr33j6wo8TAI5T3pI5Az7RH/szSfwrwhBRzIPwGCg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.6.exe"
+  "notes": "Mises à jour : adresse intégrée dans le logiciel.",
+  "signature": "UWm/tjBgVtMtgu0o/VxbTwxRLtLYMSYx67plxDURgbt8GH1uBPBuwuw9y2X3b+TpvP2oeifErap7N5+akS26Cg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.7.exe"
 }
