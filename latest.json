@@ -1,10 +1,10 @@
 {
-  "version": "1.57.5",
-  "fichier": "Gestock-Pro-Setup-1.57.5.exe",
-  "taille": 85395560,
-  "sha256": "ad69d369ae9138a940c50f78f1d8a54be542a7354a12d673388fe58abd5ec596",
-  "date": "2026-11-30",
-  "notes": "Logo du magasin en couleur (page des prix, écran client, borne) ; QR lisible sur fond sombre.",
-  "signature": "jdgB+xUdvYU2NLZNCixjlWkDAA41JJ76mF7vWrozZQxAdpWCIxJYy0xb12XDCdktOjmnrZXYTpnIB8x+Iv7VAw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.5.exe"
+  "version": "1.57.6",
+  "fichier": "Gestock-Pro-Setup-1.57.6.exe",
+  "taille": 85378807,
+  "sha256": "8d1e3037700efb217a79cba0753cf3038136c295ec5c336d42458910960f041c",
+  "date": "2026-12-04",
+  "notes": "Caisse : Supprimer ligne en rouge, bouton Retour transparent.",
+  "signature": "hXaKlEkTKS33H3wnVl9oX4SCovVG8XGDl8iMbVeqQkOrJRr33j6wo8TAI5T3pI5Az7RH/szSfwrwhBRzIPwGCg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.6.exe"
 }
