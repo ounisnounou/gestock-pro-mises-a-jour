@@ -1,10 +1,10 @@
 {
-  "version": "1.57.7",
-  "fichier": "Gestock-Pro-Setup-1.57.7.exe",
-  "taille": 85422640,
-  "sha256": "257d8265b7147c83692cba4c7e66c39c0ddb552807c9bf757c03b6e5ca80b23b",
-  "date": "2026-12-04",
-  "notes": "Mises à jour : adresse intégrée dans le logiciel.",
-  "signature": "UWm/tjBgVtMtgu0o/VxbTwxRLtLYMSYx67plxDURgbt8GH1uBPBuwuw9y2X3b+TpvP2oeifErap7N5+akS26Cg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.7.exe"
+  "version": "1.57.8",
+  "fichier": "Gestock-Pro-Setup-1.57.8.exe",
+  "taille": 85424978,
+  "sha256": "4d0eeb3d6c07fdd3a10ca4eb221c2a3f3669bca2e133f5208c7fb10a600a4dd8",
+  "date": "2026-12-07",
+  "notes": "Dépenses plus lisibles + gérer les catégories ; bons imprimables en ticket 80 mm.",
+  "signature": "tnHmQleizWJEYsnCnArQL1AQ1YYT+TKhJ3m+1odw8YnRSCeuft+NP7idYRjLf27A3SJ0kjMeuL/vSTEK5vpvAg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.8.exe"
 }
