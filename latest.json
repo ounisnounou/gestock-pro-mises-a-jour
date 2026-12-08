@@ -1,10 +1,10 @@
 {
-  "version": "1.58.1",
-  "fichier": "Gestock-Pro-Setup-1.58.1.exe",
-  "taille": 88150648,
-  "sha256": "bde374af121a029a9d37439df11f6bce84ccf3b680ddae8ce4d76885f8673cc3",
+  "version": "1.59.0",
+  "fichier": "Gestock-Pro-Setup-1.59.0.exe",
+  "taille": 88233197,
+  "sha256": "c51b35555ac74ce84c4aec9e9305f39b8e45a7c0182b23b8b7687fd69548606f",
   "date": "2026-12-08",
-  "notes": "G12 et G12 bis se remplissent ensemble",
-  "signature": "3QS/x+7KEgf7v5X2rJX/ofjRVmfpGCfDwrgD3vpjHLE0jGeLClbF1BO36HD7jPdxEFt5j751bzAT1l5rmJzqAw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.58.1.exe"
+  "notes": "G12 / G12 bis : le vrai PDF officiel rempli, cases modifiables",
+  "signature": "S2lwGtBPKeHn/vI2AUVZtns5IhyIu7tB9SFNaS4vAOTyrkSOMmm/I9A564YaLjCeVyPGyXxXq4uYU8QE0osvDQ==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.59.0.exe"
 }
