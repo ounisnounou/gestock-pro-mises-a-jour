@@ -1,10 +1,10 @@
 {
-  "version": "1.57.8",
-  "fichier": "Gestock-Pro-Setup-1.57.8.exe",
-  "taille": 85424978,
-  "sha256": "4d0eeb3d6c07fdd3a10ca4eb221c2a3f3669bca2e133f5208c7fb10a600a4dd8",
-  "date": "2026-12-07",
-  "notes": "Dépenses plus lisibles + gérer les catégories ; bons imprimables en ticket 80 mm.",
-  "signature": "tnHmQleizWJEYsnCnArQL1AQ1YYT+TKhJ3m+1odw8YnRSCeuft+NP7idYRjLf27A3SJ0kjMeuL/vSTEK5vpvAg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.57.8.exe"
+  "version": "1.58.0",
+  "fichier": "Gestock-Pro-Setup-1.58.0.exe",
+  "taille": 88199299,
+  "sha256": "7ea0fe9650faed189c05d4eacc67247dc5142e14c377c2e907bd22a5b9098d98",
+  "date": "2026-12-08",
+  "notes": "Déclarations IFU G12 / G12 bis : saisie et impression sur le formulaire officiel",
+  "signature": "efY1SP0zxzjCtuennQ10g3Q5CtP6SInuuC9uzgwx4Ms8adoV/riQENt7EO4eAhHkvfymnLXbFbiPruBgIKxtCw==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.58.0.exe"
 }
