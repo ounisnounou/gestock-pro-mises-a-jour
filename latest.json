@@ -1,10 +1,10 @@
 {
-  "version": "1.60.0",
-  "fichier": "Gestock-Pro-Setup-1.60.0.exe",
-  "taille": 88229126,
-  "sha256": "bb9d63418c7e3936846503445c8afa9028c9cffb8b6043c3c16fe19215522009",
+  "version": "1.61.0",
+  "fichier": "Gestock-Pro-Setup-1.61.0.exe",
+  "taille": 88240440,
+  "sha256": "af158966f8eae1933048686b918f8a6923c11563a770b39799bc281e66eeb92d",
   "date": "2026-12-09",
-  "notes": "IFU : calcul automatique des totaux et de l'IFU, tableau aligné sur les colonnes",
-  "signature": "excMGuAxaWKC+YTrf4LAic/i4Zvqa+uMFFV+u+YYUD/YNenDdLt0EwP2YftqrM8ys3h4ItMEty3AwKjdZZv7Cw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.60.0.exe"
+  "notes": "Rappels des échéances IFU (G12, tranches, G12 bis)",
+  "signature": "bSnC9HxOPB8gp02TfxQNWxhn0bAtkYUd/1W78Dtst+cbP2z6Z/uPl1hGesfzXcRk+bWvnWM/4U2ieJBp8rmlAg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.61.0.exe"
 }
