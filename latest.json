@@ -1,10 +1,10 @@
 {
-  "version": "1.59.2",
-  "fichier": "Gestock-Pro-Setup-1.59.2.exe",
-  "taille": 88212277,
-  "sha256": "54dd31516edbf26a43d48b8d7239e33c806677e9ec95a02e3493bea18bf544ac",
+  "version": "1.59.3",
+  "fichier": "Gestock-Pro-Setup-1.59.3.exe",
+  "taille": 88241959,
+  "sha256": "6f3680487bcf1ab8a34a4422577314d3f56ffcb256dae1df5d5e1eea975cf65a",
   "date": "2026-12-09",
-  "notes": "IFU : texte plus grand et gras, en-tête recalé",
-  "signature": "R7GzEhPf+KzqDwygi6U4Ra9UUnqEKtc3j2/K1dvqUc04k2rO5W9NJeMrbqpcWGQrA7uTEpIGKhLluFvNfyeYCQ==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.59.2.exe"
+  "notes": "IFU : texte gras et grand aussi dans Edge",
+  "signature": "fPKyBA8TNAUmh050l/kOKXhwcrVMtBqPvYmJdEIyGgB0dosC1Y1pqAMaNIOOD0kppq7Swhirl2XbdTadJgVsCw==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.59.3.exe"
 }
