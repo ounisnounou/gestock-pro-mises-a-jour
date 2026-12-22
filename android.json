@@ -6,5 +6,6 @@
   "sha256": "641374cb6293f4ed1c3f2344df85cd6740c0498786b13bf31fe1f10f32546724",
   "taille": 36708030,
   "notes": "Disposition tablette : produits et ticket côte à côte, menu sur le côté, favoris, tickets en attente, modification d'un produit.",
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "signature": "xbWSWrPtlIVss67bGGMAIJG/q/9hRLPQrHd33GZGBUyd8eIWLuNBTMPuErPzpbuHapSnxY+H4lSk9xagVQn5AQ=="
 }
