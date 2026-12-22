@@ -1,11 +1,10 @@
 {
-  "version": "1.1.31",
-  "code": 33,
-  "fichier": "Gestock-Pro-Android-1.1.31.apk",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.31.apk",
-  "sha256": "e744f782f3a277ab8a380bf324c8914066531956271701219c6f370ff0430040",
-  "taille": 36699110,
-  "notes": "Nouvelles clés de signature des mises à jour.",
-  "date": "2026-11-30",
-  "signature": "lyiL8fWpN/scBLU9QSNoyscuunmKAjIr+dvh6EH5bfoVvLMY96JMEfR2UP2YB14z9vnsygpLXW0RE9rtr/+WDg=="
+  "version": "1.1.32",
+  "code": 34,
+  "fichier": "Gestock-Pro-Android-1.1.32.apk",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.32.apk",
+  "sha256": "641374cb6293f4ed1c3f2344df85cd6740c0498786b13bf31fe1f10f32546724",
+  "taille": 36708030,
+  "notes": "Disposition tablette : produits et ticket côte à côte, menu sur le côté, favoris, tickets en attente, modification d'un produit.",
+  "date": "2026-12-22"
 }
