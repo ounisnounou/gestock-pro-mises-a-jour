@@ -1,1 +1,1 @@
-{"version": "1.1.32", "code": 34, "notes": "Disposition tablette : produits et ticket côte à côte, menu sur le côté, favoris, tickets en attente, modification d'un produit."}
+{"version": "1.1.33", "code": 35, "notes": "Corrections : ventes sans Wi-Fi jamais bloquées ni perdues, heure et vendeur exacts, promotions et poids sans Wi-Fi, montant reçu incomplet mis au crédit, prix d'achat gardé à la réception, recherche des prix sans Wi-Fi."}
