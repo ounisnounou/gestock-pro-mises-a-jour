@@ -6,5 +6,6 @@
   "sha256": "d6380a455de2c5430d71550f8eabe1382030a6f81bcbd3526c956cceda150be8",
   "taille": 36709590,
   "notes": "Corrections : ventes sans Wi-Fi jamais bloquées ni perdues, heure et vendeur exacts, promotions et poids sans Wi-Fi, montant reçu incomplet mis au crédit, prix d'achat gardé à la réception, recherche des prix sans Wi-Fi.",
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "signature": "2cX/5JIHrraVjh2zyse3vCF+NXZmow73xtEp5j9nAxXZ+0MCW7dswuYHaiUlr5rZyxufVPJYV3mZyzy2NYiOAQ=="
 }
