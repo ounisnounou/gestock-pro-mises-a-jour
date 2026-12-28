@@ -1,11 +1,10 @@
 {
-  "version": "1.1.35",
-  "code": 37,
-  "fichier": "Gestock-Pro-Android-1.1.35.apk",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.35.apk",
-  "sha256": "653c58171309473b73ffc23f4a6909fcd63f848ab0f2580cf4ba54ecee4aee0c",
-  "taille": 36712346,
-  "notes": "Nouvelles icônes à la couleur du magasin. Bouton Facture sur l'accueil : photographier une facture d'achat en un toucher, même hors du magasin.",
-  "date": "2026-12-28",
-  "signature": "2KTtYhtGOOGe82XhMu+J3Gf0qRhlRI7V4JhEWf8/ZRIG88b1O1P4UzYqk28XbQCrimNne25c0gSe98ME/D0pBQ=="
+  "version": "1.1.36",
+  "code": 38,
+  "fichier": "Gestock-Pro-Android-1.1.36.apk",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.36.apk",
+  "sha256": "cc68051b76b08e1348302f46bffcb3a842125f52b7234eb158c78edc945d6d41",
+  "taille": 36714662,
+  "notes": "Facture d'achat : appareil photo, images du téléphone ou PDF. Partager une facture vers Gestock Pro depuis WhatsApp.",
+  "date": "2026-12-28"
 }
