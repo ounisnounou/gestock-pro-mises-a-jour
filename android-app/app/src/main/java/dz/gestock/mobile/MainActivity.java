@@ -9,6 +9,7 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(ReseauPlugin.class);
         registerPlugin(ImprimantePlugin.class);
         registerPlugin(MiseAJourPlugin.class);
+        registerPlugin(PartagePlugin.class);
         super.onCreate(savedInstanceState);
     }
 }
