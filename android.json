@@ -1,11 +1,10 @@
 {
-  "version": "1.1.34",
-  "code": 36,
-  "fichier": "Gestock-Pro-Android-1.1.34.apk",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.34.apk",
-  "sha256": "56289f3cc17dd6b95158f4fa8645e72586588307f3f4f1db012fa94cb87dcfd9",
-  "taille": 36709834,
-  "notes": "Plus rapide : le téléphone ne recharge que les produits qui ont changé, données compressées sur le Wi-Fi.",
-  "date": "2026-12-28",
-  "signature": "ifs+jc2zrAU+USbNn/iBc+z4GwGGDGw8/vu5iXGIeo6VxkCtk9fVuk6yfNCep7bm65aO4Yf6gvCbPmBStyUNBg=="
+  "version": "1.1.35",
+  "code": 37,
+  "fichier": "Gestock-Pro-Android-1.1.35.apk",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.35.apk",
+  "sha256": "653c58171309473b73ffc23f4a6909fcd63f848ab0f2580cf4ba54ecee4aee0c",
+  "taille": 36712346,
+  "notes": "Nouvelles icônes à la couleur du magasin. Bouton Facture sur l'accueil : photographier une facture d'achat en un toucher, même hors du magasin.",
+  "date": "2026-12-28"
 }
