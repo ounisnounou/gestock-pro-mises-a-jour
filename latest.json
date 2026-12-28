@@ -1,10 +1,10 @@
 {
-  "version": "1.65.0",
-  "fichier": "Gestock-Pro-Setup-1.65.0.exe",
-  "taille": 88216018,
-  "sha256": "28d34db30bb6d1723ea6a8287c6c4bce00b01fa5513db183782442b45802a350",
-  "date": "2026-12-27",
-  "notes": "Corrections pour l'application du téléphone : ventes sans Wi-Fi avec la bonne heure et le bon vendeur, prix d'achat gardé à la réception, code PIN à 4 chiffres.",
-  "signature": "iAiFJwPtD7I/nu60R2cJMckaCf5D90TvT01N10GySk3G471FGM9GPI2nqlh3IsRTwx+NLfizvF1PluM5LGeBAQ==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.65.0.exe"
+  "version": "1.66.0",
+  "fichier": "Gestock-Pro-Setup-1.66.0.exe",
+  "taille": 88234044,
+  "sha256": "afbd3693ffb9797e2c820dbbfa8adb10e5e6bfa25b64ab8e2224db7b74f39bac",
+  "date": "2026-12-28",
+  "notes": "Plus rapide, surtout avec plusieurs ordinateurs : les rapports ne bloquent plus la caisse, recherche des dettes et des tickets immédiate, données compressées sur le réseau. Le premier démarrage après la mise à jour peut durer un peu plus longtemps.",
+  "signature": "Yy8hyQQRrRFpH0xcJkOQ5Q78pCHu2sezHCx6FUg2c9uPUw7tYay/HB0rxBYZuWvueM6w8GERqFQKvGxfg4v3CA==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.66.0.exe"
 }
