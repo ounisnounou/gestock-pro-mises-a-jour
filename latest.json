@@ -1,10 +1,10 @@
 {
-  "version": "1.67.0",
-  "fichier": "Gestock-Pro-Setup-1.67.0.exe",
-  "taille": 88282499,
-  "sha256": "daf0db2485f531ea3152c21f9a377550bb3ebdb0e5811f4a78bb8fbce8cdbebd",
-  "date": "2026-12-29",
-  "notes": "Caisse : un article scanné dans la fenêtre « Code-barres inconnu » n'est plus jamais associé au mauvais produit, confirmation avant d'associer un code. Nouveau produit : un code scanné ne devient plus le nom. Étiquettes : flèches pour régler la position sur le papier (tous les modèles rouleau), bouton « Imprimer un essai », modèles en images à la caisse avec les modèles Rayon, dernier modèle retenu.",
-  "signature": "3sRdELewLwuK3Pu7hb0ukHH2eKlhOBcQq/orltvToK0/FHxSIEGEYR1PQ4wjc61flcpRgqT2IBPUgJCszyi3Bw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.67.0.exe"
+  "version": "1.68.0",
+  "fichier": "Gestock-Pro-Setup-1.68.0.exe",
+  "taille": 88236606,
+  "sha256": "fb660e7077bd65d2f2fc14c98aa646235f9d4339c61d9aa1f403776eb0c66883",
+  "date": "2026-12-30",
+  "notes": "Étiquettes : éditeur refait et simple (papier, présentation, ce qui s'affiche), même écran pour la balance, flèches pour déplacer toute l'étiquette ou un seul élément, rien n'est enregistré avant « Enregistrer ». Caisse : un seul bouton « Étiquette », fenêtre simplifiée (aperçu, nombre, imprimer). Vos anciens modèles sont gardés.",
+  "signature": "f4jGCBo1w1y/m00WfaPqbkjnWIILwbwP8ShDaX3y9o39/ehg49R32jq6pa88rB61l2q9JGM1bczhgu+BJGn+DA==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.0.exe"
 }
