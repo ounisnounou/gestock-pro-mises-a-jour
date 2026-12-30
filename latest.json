@@ -1,10 +1,10 @@
 {
-  "version": "1.68.1",
-  "fichier": "Gestock-Pro-Setup-1.68.1.exe",
-  "taille": 88222223,
-  "sha256": "76f437bf12ab41a3dab9315762e0c355e0c68d12a8069f3050b0632eba87346a",
+  "version": "1.68.2",
+  "fichier": "Gestock-Pro-Setup-1.68.2.exe",
+  "taille": 88226670,
+  "sha256": "6471ee8245c7a74eddb0f21d65e8cee371fe570a49dc15ec3366b3c10da32d2b",
   "date": "2026-12-30",
-  "notes": "Étiquettes : depuis la caisse, bouton « Modifier les étiquettes » (Étiquette, puis Changer) qui ouvre l'éditeur sur l'étiquette choisie, et bouton « Retour à la caisse » : la vente en cours est gardée.",
-  "signature": "6Ns1kbx4me6d2vHTnvi29qZy8kO/U29pijFwt2vuuqTXHy0461bhpU6I4INOpEPNHSXxOT8sJjYt+2PCadIuBw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.1.exe"
+  "notes": "Éditeur d'étiquettes : l'aperçu bouge maintenant avec les flèches quand « Tout » est choisi, et le décalage s'affiche en grand.",
+  "signature": "SHmpuJsbzDY/nVHANmIZdMKuc2+StzbBpoedkdCx/eUq8pf0Dy4eVXw/IAyAiYWLrwXuMn4eA9hopP9EQwhdAw==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.2.exe"
 }
