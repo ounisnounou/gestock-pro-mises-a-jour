@@ -1,10 +1,10 @@
 {
-  "version": "1.68.3",
-  "fichier": "Gestock-Pro-Setup-1.68.3.exe",
-  "taille": 88253020,
-  "sha256": "8aeae9f2f5165106e44043ee924483f37f6836471e9b9b84be4018eb0a9118bf",
+  "version": "1.68.4",
+  "fichier": "Gestock-Pro-Setup-1.68.4.exe",
+  "taille": 88295139,
+  "sha256": "5109e9fdab5716b33788730bcdc623dc4f475f9feef0d825daffab5f1741ca88",
   "date": "2026-12-30",
-  "notes": "Étiquettes A4 / A5 : bouton « Voir la feuille » (la page entière avec vos produits), marge de 5 mm pour que l'imprimante ne coupe rien, et avertissement avant d'imprimer une étiquette Promo pour un produit qui n'est pas en promotion.",
-  "signature": "hG8xcQnmEAHeOtIS0lb6QDbNX6NYdsr7wTCPP3zBBHRoZxv2OemzZLfXjmcMrimRRHgXb4MBv2//KAt8ppPKCQ==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.3.exe"
+  "notes": "Code-barres inconnu : scannez l'ancien code-barres du produit dans la fenêtre, le programme propose d'associer le nouveau code à ce produit. Les deux codes sont ensuite reconnus.",
+  "signature": "Gn4FKuZZHuvdLoc/jsY+YNUkEyD3ofZONywAjrLb2PdFk75AoRdcKuqB6F4BfWXl+Gtr8BNlsPYeyGSsKNihBA==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.4.exe"
 }
