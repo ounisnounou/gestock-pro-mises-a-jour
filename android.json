@@ -6,5 +6,6 @@
   "sha256": "270690d086ba6561c14e78bddb6c93de6a94f42ef3e3af1f2cef3522b2348b9e",
   "taille": 36721550,
   "notes": "Inventaire à plusieurs : magasin ou réserve, le téléphone prévient si un produit est déjà compté (Ajouter / Annuler), et rien ne se perd sans Wi-Fi.",
-  "date": "2027-01-01"
+  "date": "2027-01-01",
+  "signature": "TLSaoAAPwE5rSgNV+NIsYgly8O1L3Qy2mXTBOz+sAmVexV+WpMMpdzLcuVzW5y8eUI1DaHBYATxpD2McgqPyCA=="
 }
