@@ -1,11 +1,10 @@
 {
-  "version": "1.1.36",
-  "code": 38,
-  "fichier": "Gestock-Pro-Android-1.1.36.apk",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.36.apk",
-  "sha256": "cc68051b76b08e1348302f46bffcb3a842125f52b7234eb158c78edc945d6d41",
-  "taille": 36714662,
-  "notes": "Facture d'achat : appareil photo, images du téléphone ou PDF. Partager une facture vers Gestock Pro depuis WhatsApp.",
-  "date": "2026-12-28",
-  "signature": "tXrFKw0Glvhpx/bbjsl3BcZ5l1mHyk0XoPwS1r8vEEabIFrRe2WNAJocw5UFwxA9Wb7JAlcJ3Irh5lQxvSLrAQ=="
+  "version": "1.1.37",
+  "code": 39,
+  "fichier": "Gestock-Pro-Android-1.1.37.apk",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.37.apk",
+  "sha256": "270690d086ba6561c14e78bddb6c93de6a94f42ef3e3af1f2cef3522b2348b9e",
+  "taille": 36721550,
+  "notes": "Inventaire à plusieurs : magasin ou réserve, le téléphone prévient si un produit est déjà compté (Ajouter / Annuler), et rien ne se perd sans Wi-Fi.",
+  "date": "2027-01-01"
 }
