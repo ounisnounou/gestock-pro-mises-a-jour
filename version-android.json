@@ -1,1 +1,1 @@
-{"version":"1.1.37","code":39,"notes":"Inventaire à plusieurs : magasin ou réserve, le téléphone prévient si un produit est déjà compté (Ajouter / Annuler), et rien ne se perd sans Wi-Fi."}
+{"version": "1.1.38", "code": 40, "notes": "Inventaire plus simple : choisissez Magasin ou Réserve, puis scannez. Tous les téléphones comptent dans le même inventaire."}
