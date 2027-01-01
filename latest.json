@@ -1,10 +1,10 @@
 {
-  "version": "1.68.8",
-  "fichier": "Gestock-Pro-Setup-1.68.8.exe",
-  "taille": 88218052,
-  "sha256": "9c5e657d0129220853b8fbd87b93f9f4076d0a35e8a829ca3149b965554fef6f",
+  "version": "1.69.0",
+  "fichier": "Gestock-Pro-Setup-1.69.0.exe",
+  "taille": 88250218,
+  "sha256": "d956c92880c8d4f586ea850492ea2db039dfc434b8917d8ff32d93a60f5c3580",
   "date": "2027-01-01",
-  "notes": "L'étiquette que vous réglez et enregistrez sort partout, à la caisse aussi. Le texte ne touche plus le bord.",
-  "signature": "zjHnkysSkAddkelly0t95swYbnIxWXnNUBH/i2ow1YNxcLcEdcxGhCwDuZjAlGT3gJrmy900jId3bXlii5fCAg==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.8.exe"
+  "notes": "Inventaire à plusieurs téléphones : magasin et réserve séparés, avertissement si un produit est déjà compté, rien ne se perd sans Wi-Fi.",
+  "signature": "gLSxpxvimspdG5tC5gZQKLIygLOysV4Nqx92zuexc5XvvbMeJuy+MizyQN7WHGPjlR8Qqc6meVMvVnrinF/+Aw==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.69.0.exe"
 }
