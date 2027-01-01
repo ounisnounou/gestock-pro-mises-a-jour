@@ -1,10 +1,10 @@
 {
-  "version": "1.68.6",
-  "fichier": "Gestock-Pro-Setup-1.68.6.exe",
-  "taille": 88269219,
-  "sha256": "8f81ac416defa62729ec048a78d23a63f9941cd4891171269042152fcd66a6f2",
-  "date": "2026-12-31",
-  "notes": "Étiquettes : « Régler l'imprimante » (une seule fois), puis l'écran est comme le papier.",
-  "signature": "eqM7J1EcDdk6AeLWmC3hQ+gx9gAHMQKFoh83NCoISeetZ/XQGTQq/T9KV1M+EKTgqoQc3QpLoN1XKlik8frDAw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.6.exe"
+  "version": "1.68.7",
+  "fichier": "Gestock-Pro-Setup-1.68.7.exe",
+  "taille": 88224028,
+  "sha256": "e33a2496d068c0326006197719bd30e44d182084d755a90555be712d473ce62e",
+  "date": "2027-01-01",
+  "notes": "« Régler l'imprimante » : les boutons restent utilisables et chaque correction est enregistrée tout de suite.",
+  "signature": "klj6JZw5GZbrOE40I+nB3UI8OMcfxrHcUsy21bLmpHtjVWMUeAhRkcgCvN5EDs14EToTGoOL/GD+bhdNnMaJDA==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.7.exe"
 }
