@@ -1,11 +1,10 @@
 {
-  "version": "1.1.37",
-  "code": 39,
-  "fichier": "Gestock-Pro-Android-1.1.37.apk",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.37.apk",
-  "sha256": "270690d086ba6561c14e78bddb6c93de6a94f42ef3e3af1f2cef3522b2348b9e",
-  "taille": 36721550,
-  "notes": "Inventaire à plusieurs : magasin ou réserve, le téléphone prévient si un produit est déjà compté (Ajouter / Annuler), et rien ne se perd sans Wi-Fi.",
-  "date": "2027-01-01",
-  "signature": "TLSaoAAPwE5rSgNV+NIsYgly8O1L3Qy2mXTBOz+sAmVexV+WpMMpdzLcuVzW5y8eUI1DaHBYATxpD2McgqPyCA=="
+  "version": "1.1.38",
+  "code": 40,
+  "fichier": "Gestock-Pro-Android-1.1.38.apk",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.38.apk",
+  "sha256": "66622ce73595ade4d2d0170fb2e196b8b1900ec8785ce54eb684497456afdf35",
+  "taille": 36721230,
+  "notes": "Inventaire plus simple : choisissez Magasin ou Réserve, puis scannez. Tous les téléphones comptent dans le même inventaire.",
+  "date": "2027-01-01"
 }
