@@ -1,10 +1,10 @@
 {
-  "version": "1.68.7",
-  "fichier": "Gestock-Pro-Setup-1.68.7.exe",
-  "taille": 88224028,
-  "sha256": "e33a2496d068c0326006197719bd30e44d182084d755a90555be712d473ce62e",
+  "version": "1.68.8",
+  "fichier": "Gestock-Pro-Setup-1.68.8.exe",
+  "taille": 88218052,
+  "sha256": "9c5e657d0129220853b8fbd87b93f9f4076d0a35e8a829ca3149b965554fef6f",
   "date": "2027-01-01",
-  "notes": "« Régler l'imprimante » : les boutons restent utilisables et chaque correction est enregistrée tout de suite.",
-  "signature": "klj6JZw5GZbrOE40I+nB3UI8OMcfxrHcUsy21bLmpHtjVWMUeAhRkcgCvN5EDs14EToTGoOL/GD+bhdNnMaJDA==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.7.exe"
+  "notes": "L'étiquette que vous réglez et enregistrez sort partout, à la caisse aussi. Le texte ne touche plus le bord.",
+  "signature": "zjHnkysSkAddkelly0t95swYbnIxWXnNUBH/i2ow1YNxcLcEdcxGhCwDuZjAlGT3gJrmy900jId3bXlii5fCAg==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.68.8.exe"
 }
