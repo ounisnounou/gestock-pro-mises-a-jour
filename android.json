@@ -1,11 +1,10 @@
 {
-  "version": "1.1.38",
-  "code": 40,
-  "fichier": "Gestock-Pro-Android-1.1.38.apk",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.38.apk",
-  "sha256": "66622ce73595ade4d2d0170fb2e196b8b1900ec8785ce54eb684497456afdf35",
-  "taille": 36721230,
-  "notes": "Inventaire plus simple : choisissez Magasin ou Réserve, puis scannez. Tous les téléphones comptent dans le même inventaire.",
-  "date": "2027-01-01",
-  "signature": "2ICX9I0Z2mrtT+QlNDnVwgiqc3BWdg+zzKq9tUtrZ3eL4On2X1ACG0iLhYIzskkTdb/gOA8tT9/jYoMrSRsWDg=="
+  "version": "1.1.39",
+  "code": 41,
+  "fichier": "Gestock-Pro-Android-1.1.39.apk",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.39.apk",
+  "sha256": "b7780822b3ecc725bf6d4291bdcddc55123f37f91564dbd8482d1e78ae1557e0",
+  "taille": 36722194,
+  "notes": "Inventaire : bouton « + Ajouter une quantité » et cases Colis / Unités.",
+  "date": "2027-01-01"
 }
