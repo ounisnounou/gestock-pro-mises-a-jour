@@ -6,5 +6,6 @@
   "sha256": "66622ce73595ade4d2d0170fb2e196b8b1900ec8785ce54eb684497456afdf35",
   "taille": 36721230,
   "notes": "Inventaire plus simple : choisissez Magasin ou Réserve, puis scannez. Tous les téléphones comptent dans le même inventaire.",
-  "date": "2027-01-01"
+  "date": "2027-01-01",
+  "signature": "2ICX9I0Z2mrtT+QlNDnVwgiqc3BWdg+zzKq9tUtrZ3eL4On2X1ACG0iLhYIzskkTdb/gOA8tT9/jYoMrSRsWDg=="
 }
