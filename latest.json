@@ -1,10 +1,10 @@
 {
-  "version": "1.69.3",
-  "fichier": "Gestock-Pro-Setup-1.69.3.exe",
-  "taille": 88232958,
-  "sha256": "8701e1ccdcc1d8fd16f370390a68321832574bf7e0c48e586dc13a4810c46c4a",
+  "version": "1.69.4",
+  "fichier": "Gestock-Pro-Setup-1.69.4.exe",
+  "taille": 88250351,
+  "sha256": "6e9edba619b7e2959bd20cdea0cc2cceb97ae61e457364b48235726d548406de",
   "date": "2027-01-02",
-  "notes": "Inventaire au téléphone : aucun scan perdu quand deux questions « Déjà compté » arrivent ensemble.",
-  "signature": "1XUl2k5MqlPLPMpFDfxtvIWozKTq9uHGTxYoy2AIqV/7fWEPaz6VkdMVWij2ARlZlrSNPxPzaDH4EJvBH2cqAw==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.69.3.exe"
+  "notes": "Étiquettes : code-barres plus large et plus net, mieux lu. Dépenses et Caisse : la liste montre toutes les catégories.",
+  "signature": "uGN+24CXsPdFf7GcvOweHKuXtD4YWZHwWRq3vSmb+/dp8kUHRxzYq2F84GVtqpafy9vIgbLAdlGsobRdxV1fCA==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.69.4.exe"
 }
