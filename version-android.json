@@ -1,1 +1,1 @@
-{"version": "1.1.39", "code": 41, "notes": "Inventaire : bouton « + Ajouter une quantité » et cases Colis / Unités."}
+{"version": "1.1.40", "code": 42, "notes": "Inventaire : deux questions « Déjà compté » qui arrivent ensemble ne se remplacent plus, aucun scan n’est perdu."}
