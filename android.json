@@ -1,11 +1,10 @@
 {
-  "version": "1.1.39",
-  "code": 41,
-  "fichier": "Gestock-Pro-Android-1.1.39.apk",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.39.apk",
-  "sha256": "b7780822b3ecc725bf6d4291bdcddc55123f37f91564dbd8482d1e78ae1557e0",
-  "taille": 36722194,
-  "notes": "Inventaire : bouton « + Ajouter une quantité » et cases Colis / Unités.",
-  "date": "2027-01-01",
-  "signature": "uGKhKrPM0pOX8V0SXaCjfgldrbwoUEqz7j+mQ6i5UvXAoXeskPRAGrF0PF0Jkp/BWj+GrV0u66ZZW65a5rjvBw=="
+  "version": "1.1.40",
+  "code": 42,
+  "fichier": "Gestock-Pro-Android-1.1.40.apk",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Android-1.1.40.apk",
+  "sha256": "74ee973983a0d4f50aa877eabba4ec5609751182ad78f8480e7a6103cd62a9fe",
+  "taille": 36722470,
+  "notes": "Inventaire : deux questions « Déjà compté » qui arrivent ensemble ne se remplacent plus, aucun scan n’est perdu.",
+  "date": "2027-01-02"
 }
