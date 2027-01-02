@@ -1,10 +1,10 @@
 {
-  "version": "1.69.4",
-  "fichier": "Gestock-Pro-Setup-1.69.4.exe",
-  "taille": 88250351,
-  "sha256": "6e9edba619b7e2959bd20cdea0cc2cceb97ae61e457364b48235726d548406de",
+  "version": "1.69.5",
+  "fichier": "Gestock-Pro-Setup-1.69.5.exe",
+  "taille": 88277602,
+  "sha256": "8db663ab6dd1e035a66045ac976af7ee128b29c4568251b3f0f47ed19f1a56a5",
   "date": "2027-01-02",
-  "notes": "Étiquettes : code-barres plus large et plus net, mieux lu. Dépenses et Caisse : la liste montre toutes les catégories.",
-  "signature": "uGN+24CXsPdFf7GcvOweHKuXtD4YWZHwWRq3vSmb+/dp8kUHRxzYq2F84GVtqpafy9vIgbLAdlGsobRdxV1fCA==",
-  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.69.4.exe"
+  "notes": "Caisse : bouton « Nouveau produit ». Étiquette : prix de la pièce ou du colis, au choix.",
+  "signature": "aiBJS4ALDbcsqysUfDLJrer8LgUuHUzVgBYMwc0kvqjuGtt1dE1B5IuZ634WHEP/Af+qj0ft1DvD6XCD8iAeCA==",
+  "url": "https://raw.githubusercontent.com/ounisnounou/gestock-pro-mises-a-jour/main/versions/Gestock-Pro-Setup-1.69.5.exe"
 }
